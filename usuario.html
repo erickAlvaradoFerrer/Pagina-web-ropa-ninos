@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidado Con Los Gatitos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="menu-high">         
+            <nav class="menu-nav">
+                <div class="name">
+                    <a href="index.html"> 
+                         <h1> CCLG </h1>  
+                    </a>
+                </div>
+                <ul class="menu-der">
+                    <li>
+                        <a href="usuario.html" class="usuario"> <i class="fa-solid fa-user"></i></a>
+                    </li>
+                    <li>
+                        <a href="favoritos.html" class="favoritos"> <i class="fa-solid fa-heart"></i></a>
+                    </li>
+                    <li>
+                        <a href="carrito.html" class="carrito"> <i class="fa-solid fa-cart-shopping"></i></a> 
+                    </li>
+                </ul>
+                <ul class="menu">
+                    <li><div class="dropdown">
+                        <button class="menu_boton"><a href="/ninos.html">Niños</a></button>
+                        <div class="dropdown-content">
+                            <a href="/ninosRopa.html">Ropa</a>
+                            <a href="/ninosZapatos.html">Zapatos</a>
+                            <a href="/ninosAccesorios.html">Accesorios</a>
+                        </div>
+                    </div>
+                    </li>
+                    <li><div class="dropdown">
+                        <button class="menu_boton"><a href="/ninas.html">Niñas</a></button>
+                        <div class="dropdown-content">
+                            <a href="/ninasRopa.html">Ropa</a>
+                            <a href="/ninasZapatos.html">Zapatos</a>
+                            <a href="/ninasAccesorios.html">Accesorios</a>
+                        </div>
+                    </li>
+                </ul>
+                
+            </nav> 
+        </div>
+        <div class="busqueda">
+            <section>
+            <form autocomplete="off"> 
+                <div> 
+                    <input type="text" class="busq" placeholder="buscar"><i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </form>
+        <div class="menu-low">
+            <div class="follow">
+                <span class="main-header__txt"> CCLG<br>
+                    !Siguenos¡ <a href=""> <i class="fa-brands fa-instagram"></i></a> <a href=""><i class="fa-brands fa-facebook"></i> </a>
+                </span> 
+            </div>
+            <div class="ubi">
+                <span class="main-header__txt">Ubicacciones<br>
+                    Encuentra tu tienda más cercana <br>
+                    <div class="tiendasU">
+                        <a href="ubi.html">  
+                            <p> Ver tiendas </p>
+                        </a>
+                    </div> 
+                </span>
+            </div>
+            <div class="help">
+                <span class="main-header__txt">¿Necesitas ayuda?<br>
+                    Contactanos - <a href="https://api.whatsapp.com/send?phone=%2B528117859169&text=Hola%2C+tengo+una+duda+sobre+tu+tienda"><i class="fa-brands fa-whatsapp"></i></a>
+                   </span> 
+            </div>
+            <div class="tiendasU" style="margin-top: 30px;">
+                <a href="/videoPromocional.html">  
+                    <p> Video Promocional </p>
+                </a>
+            </div>
+        </div>
+    </header>
+        <main>
+            <div class="contenedor__todo">
+                <div class="caja__trasera">
+                    <div class="caja__trasera-login">
+                        <h3>¿Ya tienes una cuenta?</h3>
+                        <p>Inicia sesión para entrar en la página</p>
+                        <button id="btn__iniciar-sesion">Iniciar Sesión</button>
+                    </div>
+                    <div class="caja__trasera-register">
+                        <h3>¿Aún no tienes una cuenta?</h3>
+                        <p>Regístrate para que puedas iniciar sesión</p>
+                        <button id="btn__registrarse">Regístrarse</button>
+                    </div>
+                </div>
+
+                <!--Formulario de Login y registro-->
+                <div class="contenedor__login-register">
+                    <!--Login-->
+                    <form action="" class="formulario__login">
+                        <h2>Iniciar Sesión</h2>
+                        <input type="text" placeholder="Correo Electronico">
+                        <input type="password" placeholder="Contraseña">
+                        <button>Entrar</button>
+                    </form>
+
+                    <!--Register-->
+                    <form action="" class="formulario__register">
+                        <h2>Regístrarse</h2>
+                        <input type="text" placeholder="Nombre completo">
+                        <input type="text" placeholder="Correo Electronico">
+                        <input type="text" placeholder="Usuario">
+                        <input type="password" placeholder="Contraseña">
+                        <button>Regístrarse</button>
+                    </form>
+                </div>
+            </div>
+
+        </main>
+
+        <script src="assets/js/script.js"></script>
+</body>
+</html>

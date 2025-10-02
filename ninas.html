@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"> 
+        <title>Cuidado Con Los Gatitos</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+        <link rel="stylesheet" href="estilos.css">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+          <div class="menu-high">         
+            <nav class="menu-nav">
+                <div class="name">
+                    <a href="index.html"> 
+                         <h1> CCLG </h1>  
+                    </a>
+                </div>
+                <ul class="menu-der">
+                    <li>
+                        <a href="usuario.html" class="usuario"> <i class="fa-solid fa-user"></i></a>
+                    </li>
+                    <li>
+                        <a href="favoritos.html" class="favoritos"> <i class="fa-solid fa-heart"></i></a>
+                    </li>
+                    <li>
+                        <a href="carrito.html" class="carrito"> <i class="fa-solid fa-cart-shopping"></i></a> 
+                    </li>
+                </ul>
+                <ul class="menu">
+                  <li><div class="dropdown">
+                      <button class="menu_boton"><a href="/ninos.html">Niños</a></button>
+                      <div class="dropdown-content">
+                          <a href="/ninosRopa.html">Ropa</a>
+                          <a href="/ninosZapatos.html">Zapatos</a>
+                          <a href="/ninosAccesorios.html">Accesorios</a>
+                      </div>
+                  </div>
+                  </li>
+                  <li><div class="dropdown">
+                      <button class="menu_boton"><a href="/ninas.html">Niñas</a></button>
+                      <div class="dropdown-content">
+                          <a href="ninasRopa.html">Ropa</a>
+                          <a href="/ninasZapatos.html">Zapatos</a>
+                          <a href="/ninasAccesorios.html">Accesorios</a>
+                      </div>
+                  </li>
+              </ul>
+                
+            </nav> 
+        </div>
+            <div class="busqueda">
+              <form autocomplete="off"> 
+                  <div> 
+                      <input type="text" class="busq" placeholder="buscar"><i class="fa-solid fa-magnifying-glass"></i>
+                  </div>
+              </form>
+            <div class="menu-low">
+                <div class="follow">
+                    <span class="main-header__txt"> CCLG<br>
+                        !Siguenos¡ <a href=""> <i class="fa-brands fa-instagram"></i></a> <a href=""><i class="fa-brands fa-facebook"></i> </a>
+                    </span> 
+                </div>
+                <div class="ubi">
+                    <span class="main-header__txt">Ubicacciones<br>
+                        Encuentra tu tienda más cercana <br>
+                        <div class="tiendasU">
+                            <a href="ubi.html">  
+                                <p> Ver tiendas </p>
+                            </a>
+                        </div> 
+                    </span>
+                </div>
+                <div class="help">
+                  <span class="main-header__txt">¿Necesitas ayuda?<br>
+                    Contactanos - <a href="https://api.whatsapp.com/send?phone=%2B528117859169&text=Hola%2C+tengo+una+duda+sobre+tu+tienda"><i class="fa-brands fa-whatsapp"></i></a>
+                   </span>   
+                </div>
+                <div class="tiendasU" style="margin-top: 30px;">
+                  <a href="/videoPromocional.html">  
+                      <p> Video Promocional </p>
+                  </a>
+              </div>
+            </div>
+        </header>
+
+        
+          <div class="catalog">
+            <div class="row">
+              <div class="item">
+                <img src="/img/Niñas/Ropa/1.webp">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa1.html"><b>Ropa 1</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onclick="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onclick="agregarCarrito()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/2.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa2.html"><b>Ropa 2</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/3.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href=""><b>Ropa 3</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Ropa/4.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa4.html"><b>Ropa 4</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/5.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa5.html"><b>Ropa 5</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/6.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa6.html"><b>Ropa 6</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Ropa/7.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa7.html">Ropa 7</a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/8.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa8.html"><b>Ropa 8</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/9.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa9.html"><b>Ropa 9</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Ropa/10.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa10.html"><b>Ropa 10</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/11.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa11.html"><b>Ropa 11</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/12.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa12.html"><b>Ropa 12</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Ropa/13.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa13.html"><b>Ropa 13</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/14.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa14.html"><b>Ropa 14</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/15.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa15.html"><b>Ropa 15</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Ropa/16.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa16.html"><b>Ropa 16</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/17.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa17.html"><b>Ropa 17</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/18.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa18.html"><b>Ropa 18</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Ropa/19.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa19.html"><b>Ropa 19</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Ropa/20.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Ropa/ropa20.html"><b>Ropa 20</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/1.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios1.html"><b>Ropa 21</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Accesorios/2.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios2.html"><b>Ropa 22</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/3.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios3.html"><b>Ropa 23</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/4.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios4.html"><b>Ropa 24</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Accesorios/5.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios5.html"><b>Ropa 25</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/6.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios6.html"><b>Ropa 26</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/7.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios7.htm"><b>Ropa 27</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Accesorios/8.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios8.html"><b>Ropa 28</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/9.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios9.html"><b>Ropa 29</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/10.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios10.html"><b>Ropa 30</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Accesorios/11.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios11.html"><b>Ropa 31</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/12.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios12.html"><b>Ropa 32</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/13.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios13.html"><b>Ropa 33</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Accesorios/14.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios14.html"><b>Ropa 34</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/15.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios15.html"><b>Ropa 35</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/16.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios16.html"><b>Ropa 36</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Accesorios/17.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios17.html"><b>Ropa 37</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/18.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios18.html"><b>Ropa 38</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Accesorios/19.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios19.html"><b>Ropa 39</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Accesorios/20.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Accesorios/accesorios20.html"><b>Ropa 40</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/1.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos1.html"><b>Ropa 41</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/2.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos2.html"><b>Ropa 42</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Zapatos/3.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos3.html"><b>Ropa 43</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/4.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos4.html"><b>Ropa 44</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/5.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos5.html"><b>Ropa 45</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Zapatos/6.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos6.html"><b>Ropa 46</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/7.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos7.html"><b>Ropa 47</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/8.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos8.html"><b>Ropa 48</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Zapatos/9.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos9.html"><b>Ropa 49</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/10.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos10.html"><b>Ropa 50</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/11.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos11.html"><b>Ropa 51</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Zapatos/12.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos12.html"><b>Ropa 52</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/13.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos13.html"><b>Ropa 53</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/14.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos14.html"><b>Ropa 54</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Zapatos/15.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos15.html"><b>Ropa 55</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/16.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos16.html"><b>Ropa 56</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/17.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos17.html"><b>Ropa 57</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            <div class="row">
+              <div class="item">
+                <img src="img/Niñas/Zapatos/18.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos18.html"><b>Ropa 58</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart" onload="agregarCarrito()">Agregar al carrito</button>
+                  <button class="add-to-favorites" onload="agregarFavoritos()">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/19.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos19.html"><b>Ropa 59</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <div class="item">
+                <img src="img/Niñas/Zapatos/20.webp" alt="Producto 1">
+                <div class="details">
+                  <span class="producto"><a href="/ProductosNinas/Zapatos/zapatos20.html"><b>Ropa 60</b></a></span>
+                  <span class="price">$50.00</span>
+                  <button class="add-to-cart">Agregar al carrito</button>
+                  <button class="add-to-favorites">Agregar a favoritos</button>
+                </div>
+              </div>
+              <!-- Repetir este bloque para los demás productos -->
+            </div>
+            <!-- Repetir este bloque para las demás filas -->
+            
+          </div>
+        
+        <script scr="/Producto.js"></script>
+        <script src="script.js"></script>
+        <script src="carrito.js"></script>
+    </body>
+</html>

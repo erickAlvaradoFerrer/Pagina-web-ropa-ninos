@@ -1,0 +1,448 @@
+* {    
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  font-family: 'Roboto Slab', serif;
+}
+
+.name{
+  position: absolute;
+  padding: 5px 50px;
+}
+
+
+.fondo_pagina {
+  background-color: #ffffff60; /* Fondo rosa grisáceo */
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  height: 140vh; /* Altura total de la ventana del navegador */
+  padding-top: auto;
+  margin-bottom: auto;
+  top: auto;
+  bottom: auto;
+  right: auto;
+  left: auto;
+}
+
+.fondo_productos {
+  background-color: #f2e3e869; /* Fondo blanco para el div */
+  width: 80%; /* Ancho del div */
+  max-width: 600px; /* Ancho máximo del div */
+  padding: 20px; /* Espacio interno del div */
+  text-align: center; /* Centrar el contenido del div */
+  padding-left: 100px;
+  padding-top: 100px;
+}
+
+.imagen{
+  width: 40%;
+  height: 40%;
+  margin-right: 100px;
+}
+
+
+.size-btn {
+  background-color: transparent;
+  border: 2px solid black;
+  border-radius: 30px;
+  color: black;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.cart-btn{
+  background-color: black;
+  border: 2px solid black;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.name{
+  position: absolute;
+  padding: 5px 50px;
+}
+
+.menu-high{
+  background: black;
+  height: 40px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+}
+
+nav ul{
+  float: right;
+  margin-right: 20px;
+  padding: 9px 150px;
+}
+.menu-der{
+  float: right;
+  padding: 9px;
+}
+
+.menu{
+  float: right;
+  padding: 9px 150px;
+  font-family: 'Roboto Slab', serif;
+}
+
+.menu .submenuNA {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 1177px;
+  width: 200px;
+  padding: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.menu .submenuNA button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 5px;
+  font-size: 16px;
+  background-color: black;
+  color: #e0dcdc;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px;
+}
+
+.menu .submenuNA button:hover {
+  background-color: #e0dcdc;
+  color: black;
+}
+
+.menu li:hover .submenuNA {
+  display: block;
+}
+
+.menu li:hover .submenuNA, .submenuNO:hover {
+  display: block;
+}
+
+.menu .submenuNO {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 970px;
+  width: 200px;
+  padding: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.menu .submenuNO button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 5px;
+  font-size: 16px;
+  background-color: black;
+  color: #e0dcdc;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px;
+}
+
+.menu .submenuNO button:hover {
+  background-color: #e0dcdc;
+  color: black;
+}
+
+.menu li:hover .submenuNO {
+  display: block;
+}
+
+.menu li:hover .submenuNO, .submenuNO:hover {
+  display: block;
+}
+
+nav ul li{
+  display: inline-block;
+}
+ul li a{
+  color: #e0dcdc;
+}
+.name a{
+  color: #e0dcdc;
+}
+section{
+  min-height: 100vh;
+  display: contents;
+  width: 100%;
+  position: fixed;
+}
+form div{
+  display: flex;
+  background: #e0dcdc;
+  padding: 5px 10px 5px 5px;
+  border-radius: 30px;
+  border: 2px solid black;
+}
+form input{
+  border: none;
+  background: transparent;
+  font-weight: bold;
+  padding-left: 24px;
+}
+
+.busqueda{
+  height: 40px;
+  width: 230px;
+  position: relative;
+  float: left;
+  top: 50px;
+  right: -50px;
+}
+
+input.busq:focus{
+  outline: none;
+}
+
+.tiendasU{
+  display: flex; justify-content: center; align-items: center;
+  background: black;
+  padding: 5px 10px;
+  margin: 0;
+  height: 30px;
+  border-radius: 90px;
+}
+
+.tiendasU a p {
+  color: #e0dcdc;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.menu-low{
+  color: black;
+  background: #e0dcdc;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  border-radius: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+.menu-low div{
+  padding: 20px 40px;
+}
+.menu-low a{
+  color: black;
+}
+
+.mapas {
+  display: flex;
+  flex-direction: row; flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  margin-bottom: 150px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1000px;
+  padding: 0 20px;
+}
+
+.mapas div {
+  flex-basis: 50%;
+}
+
+
+
+
+/* Estilos para la sección de carrito de compras */
+#cart {
+  border: 1px solid #ccc;
+  padding: 80px 30px 10px 30px;
+  margin-bottom: 20px;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  width: 100%;
+}
+
+#cart h2 {
+  margin-top: 0;
+}
+
+#cart-total {
+  font-weight: bold;
+}
+
+/* Estilos para los elementos del carrito de compras */
+.cart-item {
+  display: flex; justify-content: space-between; align-items: center; width: 100%
+}
+
+.cart-item-name {
+  font-weight: bold;
+  flex-grow: 1;
+}
+
+.cart-item-price {
+  margin-left: 10px;
+}
+
+/* Estilos para el botón de agregar al carrito */
+.add-to-cart-btn {
+  background-color: #000000;
+  color: #fff;
+  border: none;
+  padding: 5px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #000000;
+}
+
+/* Estilo para los menus desplegables */
+.dropdown {
+  display: inline-block;
+  position: relative;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  width: 100%;
+  overflow: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1000000;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+  background-color: white;
+  border-radius: 0px 0px 10px 10px;
+  z-index: 1000;
+}
+.dropdown-content a{
+  display: block;
+  width: 90%;
+  padding: 5px;
+  font-size: 16px;
+  background-color: black;
+  color: #e0dcdc;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px;
+  text-align: center;
+  text-decoration: none;
+  margin: 5px auto;
+}
+.dropdown-content a:hover{
+  color:#ffffff;
+  background-color: rgb(207, 207, 194);
+}
+.menu_boton{
+  width: 150px;
+  background-color: black;
+  color: white;
+  border: none;
+  margin: 1px;
+  font-size: 15px;
+}
+.menu_boton a{
+  text-decoration: none;
+  color: white;
+
+}
+.item-producto{
+  max-width: 300px;
+
+}
+.formPersonal span{
+  display: block;
+  margin-bottom: 20px;
+}
+
+.formPersonal .labelsex{
+  padding: 6px 30px;
+  border-radius: 20px;
+  border: 2px solid #ccc;
+  
+}
+
+.boxSexo:checked + label{
+  background: rgb(208, 208, 160);
+  color: white;
+  border: 2px solid ;
+}
+
+.boxSexo{
+  display:none;
+}
+.opcionesProducto{
+  padding-top: 15px;
+  width: 100%;
+}
+.opcionesProducto div{
+  max-width: 350px;
+  margin: 5px auto;
+}
+.item-producto{
+  width: 100%;
+}
+.item-producto:hover{
+  max-width: 500px;
+}
+.tablaTallas{
+  position: relative;
+  top: -20px;
+  left: 220px;
+}
+.productoPagina {
+  margin: 100px auto 150px;
+  max-width: 800px;
+  text-align: center;
+  top: 500px;
+  background-color: beige;
+}
+.precio{
+  font-size: 30px;
+}
+
+.videoContenedor{
+  position: relative;
+  top: 90px;
+}
+.textoOferta{
+  float: right;
+  font-size: 60px;
+  text-shadow: 0 0 5px #FFF, 0 0 10px #FFF, 0 0 15px #FFF, 0 0 20px #a318ff, 0 0 30px #c118ff, 0 0 40px #9b18ff, 0 0 55px #8818ff, 0 0 75px #b618ff, 40px 40px 20px #9452DE;
+  
+}
+.centrado{
+  max-width: 70%;
+  position: relative;
+  top: 150px;
+  left: 200px;
+}
+
+
+.textos{
+  top: 180px;
+  position: relative;
+  float: right;
+}
